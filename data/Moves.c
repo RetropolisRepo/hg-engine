@@ -362,7 +362,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .effect = MOVE_EFFECT_CHARGE_TURN_HIGH_CRIT,
             .split = SPLIT_SPECIAL,
             .power = 80,
-            .type = TYPE_NORMAL,
+            .type = TYPE_FLYING,
             .accuracy = 100,
             .pp = 10,
             .effectChance = 0,
@@ -376,7 +376,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = APPEAL_UNIQUE_JUDGE,
             .contestType = CONTEST_COOL,
         },
-        .description = "A two-turn attack.\\nBlades of wind hit the\\nfoe on the second\\nturn. It has a high\\ncritical-hit ratio.",
+        .description = "A two-turn attack.\\nBlades of wind hit the\\nfoe on the second\\nturn. It always lands\\na critical hit.",
     },
 
     [MOVE_SWORDS_DANCE] = {
@@ -6262,7 +6262,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = APPEAL_LAST_HEARTS,
             .contestType = CONTEST_COOL,
         },
-        .description = "The foe is slammed\\nwith a steel-hard\\ntail. It may also\\nlower the target’s\\nDefense stat.",
+        .description = "The foe is slammed\\nwith a steel-hard\\ntail. It will also\\nlower the target’s\\nDefense stat.",
     },
 
     [MOVE_METAL_CLAW] = {
