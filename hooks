@@ -684,4 +684,4 @@ arm9 ScrCmd_CreateRoamer 02045264 1
 
 0001 FieldSystem_ProcessSoundplateAtCoords 021E7DFC 3
 
-arm9 FieldSystem_RestoreMapObjectsFromSave 0203B9F4 1
+#arm9 FieldSystem_RestoreMapObjectsFromSave 0203B9F4 1

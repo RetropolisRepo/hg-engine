@@ -758,7 +758,7 @@ typedef struct OnceOnlyAbilityFlags {
     BOOL battleBondFlag;
     BOOL intrepidSwordFlag;
     BOOL dauntlessShieldFlag;
-    BOOL superSweetSyrupFlag;
+    BOOL supersweetSyrupFlag;
     BOOL zeroToHeroFlag;
 } OnceOnlyAbilityFlags;
 
@@ -766,6 +766,16 @@ typedef struct OnceOnlyMoveConditionFlags {
     u8 berryEatenAndCanBelch : 1;
     u8 padding : 7;
 } OnceOnlyMoveConditionFlags;
+
+typedef struct OctolockFlags {
+    u8 isActive : 1;
+    u8 sourceBattler : 7;
+} OctolockFlags;
+
+typedef struct SyrupBombFlags {
+    u8 turns : 3;
+    u8 sourceBattler : 5;
+} SyrupBombFlags;
 
 typedef struct MoveConditionsFlags {
     u8 endure : 1;
@@ -791,7 +801,11 @@ typedef struct MoveConditionsFlags {
     u8 firstTurnOut : 2;
 
     u8 usedRagePowder : 1;
-    u8 padding : 7;
+    u8 fickleBeamBoosted : 1;
+    u8 padding : 6;
+
+    OctolockFlags octolockFlags;
+    SyrupBombFlags syrupBombFlags;
 } MoveConditionsFlags;
 
 typedef struct MovePerformanceContext {
@@ -1021,7 +1035,7 @@ struct BattleStruct {
     /*0x30C4*/ u16 lastClientDamagingMove[CLIENT_MAX]; // Currently unused due to modernization.
     /*0x30CC*/ u16 lastClientDamagedBy[CLIENT_MAX]; // Same here.
     /*0x30D4*/ u16 lastClientMoveType[CLIENT_MAX]; // Used for modernized Conversion 2. Originally stored only the most recent damaging move.
-    /*0x30DC*/ u16 waza_no_metronome[CLIENT_MAX];
+    /*0x30DC*/ u16 moveNumberMetronome[CLIENT_MAX];
     /*0x30E4*/ int store_damage[CLIENT_MAX];
     /*0x30F4*/ int client_no_hit[CLIENT_MAX];
     /*0x3104*/ int client_no_agi;
@@ -3042,14 +3056,14 @@ void LONG_CALL UpdateTerrainOverlay(struct BattleStruct *ctx, u8 client, enum Te
 /**
  *  @brief compare battlers to determine who goes first
  *
- *  @param bw battle work structure; void * because we haven't defined the battle work structure
- *  @param sp global battle structure
+ *  @param bsys battle work structure; void * because we haven't defined the battle work structure
+ *  @param ctx global battle structure
  *  @param client1 first battler to compare
  *  @param client2 second battler to compare
  *  @param flag if nonzero, ignore quick claw and custap berry modifiers
  *  @return 0 if client1 moves first, 1 if client2 moves first, 2 if random roll between the two
  */
-u8 LONG_CALL CalcSpeed(void *bw, struct BattleStruct *sp, int client1, int client2, int flag);
+u8 LONG_CALL CalcSpeed(struct BattleSystem *bsys, struct BattleStruct *ctx, int client1, int client2, int flag);
 
 #define CALCSPEED_FLAG_NOTHING     0
 #define CALCSPEED_FLAG_NO_PRIORITY 0x80
