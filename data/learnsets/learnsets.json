@@ -39264,7 +39264,7 @@
     "LevelMoves": [
       {
         "Level": 1,
-        "Move": "MOVE_DEFENSE_CURL"
+        "Move": "MOVE_RAGE"
       },
       {
         "Level": 1,
@@ -39272,7 +39272,7 @@
       },
       {
         "Level": 1,
-        "Move": "MOVE_RAGE"
+        "Move": "MOVE_DEFENSE_CURL"
       },
       {
         "Level": 4,
@@ -39296,10 +39296,6 @@
       },
       {
         "Level": 20,
-        "Move": "MOVE_ANCIENT_POWER"
-      },
-      {
-        "Level": 22,
         "Move": "MOVE_ROLLOUT"
       },
       {
@@ -39312,7 +39308,7 @@
       },
       {
         "Level": 30,
-        "Move": "MOVE_DIG"
+        "Move": "MOVE_ANCIENT_POWER"
       },
       {
         "Level": 32,
@@ -39324,7 +39320,7 @@
       },
       {
         "Level": 40,
-        "Move": "MOVE_ROOST"
+        "Move": "MOVE_DIG"
       },
       {
         "Level": 44,
@@ -168017,7 +168013,7 @@
       },
       {
         "Level": 1,
-        "Move": "MOVE_DEFENSE_CURL"
+        "Move": "MOVE_RAGE"
       },
       {
         "Level": 1,
@@ -168025,7 +168021,7 @@
       },
       {
         "Level": 1,
-        "Move": "MOVE_RAGE"
+        "Move": "MOVE_DEFENSE_CURL"
       },
       {
         "Level": 4,
@@ -168049,10 +168045,6 @@
       },
       {
         "Level": 20,
-        "Move": "MOVE_ANCIENT_POWER"
-      },
-      {
-        "Level": 22,
         "Move": "MOVE_ROLLOUT"
       },
       {
@@ -168065,7 +168057,7 @@
       },
       {
         "Level": 30,
-        "Move": "MOVE_DIG"
+        "Move": "MOVE_ANCIENT_POWER"
       },
       {
         "Level": 32,
@@ -168077,7 +168069,7 @@
       },
       {
         "Level": 40,
-        "Move": "MOVE_ROOST"
+        "Move": "MOVE_DIG"
       },
       {
         "Level": 44,

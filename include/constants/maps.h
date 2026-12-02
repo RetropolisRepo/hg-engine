@@ -550,7 +550,8 @@
 #define MAP_NEW_DAWN_WOODS                                (MAP_ID_MAX + 2)
 #define MAP_NEW_DAWN_CLEARING                             (MAP_ID_MAX + 3)
 #define MAP_OLIVINE_LAB                                   (MAP_ID_MAX + 4)
-#define MAP_STARVIEW_ISLET                                (MAP_ID_MAX + 5)
-#define MAP_BLACKTHORN_SPIRE                              (MAP_ID_MAX + 6)
+#define MAP_ROUTE_36_GROTTO                               (MAP_ID_MAX + 5)
+#define MAP_STARVIEW_ISLET                                (MAP_ID_MAX + 6)
+#define MAP_BLACKTHORN_SPIRE                              (MAP_ID_MAX + 7)
 
 #endif // CONSTANTS_MAPS_H
