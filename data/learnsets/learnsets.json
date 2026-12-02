@@ -41048,7 +41048,7 @@
       },
       {
         "Level": 9,
-        "Move": "MOVE_FEINT"
+        "Move": "MOVE_HORN_ATTACK"
       },
       {
         "Level": 13,
@@ -41056,7 +41056,7 @@
       },
       {
         "Level": 16,
-        "Move": "MOVE_HORN_ATTACK"
+        "Move": "MOVE_FEINT"
       },
       {
         "Level": 19,
