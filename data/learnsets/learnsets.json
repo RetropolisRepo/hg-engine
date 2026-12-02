@@ -116331,11 +116331,11 @@
       },
       {
         "Level": 25,
-        "Move": "MOVE_RAZOR_WIND"
+        "Move": "MOVE_FLAME_CHARGE"
       },
       {
         "Level": 29,
-        "Move": "MOVE_FLAME_CHARGE"
+        "Move": "MOVE_RAZOR_WIND"
       },
       {
         "Level": 32,
@@ -116464,11 +116464,11 @@
       },
       {
         "Level": 27,
-        "Move": "MOVE_RAZOR_WIND"
+        "Move": "MOVE_FLAME_CHARGE"
       },
       {
         "Level": 31,
-        "Move": "MOVE_FLAME_CHARGE"
+        "Move": "MOVE_RAZOR_WIND"
       },
       {
         "Level": 34,
@@ -116606,11 +116606,11 @@
       },
       {
         "Level": 27,
-        "Move": "MOVE_RAZOR_WIND"
+        "Move": "MOVE_FLAME_CHARGE"
       },
       {
         "Level": 31,
-        "Move": "MOVE_FLAME_CHARGE"
+        "Move": "MOVE_RAZOR_WIND"
       },
       {
         "Level": 34,
