@@ -66,7 +66,7 @@ void LONG_CALL BugContest_Judge(BugContest *bugContest)
         }
         break;
     case 1:
-        bugContest->prize = ITEM_EVERSTONE;
+        bugContest->prize = ITEM_HEART_SCALE;
         break;
     case 2:
         bugContest->prize = ITEM_SITRUS_BERRY;

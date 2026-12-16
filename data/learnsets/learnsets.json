@@ -2318,10 +2318,15 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
+      "MOVE_FEINT_ATTACK",
+      "MOVE_FORESIGHT",
+      "MOVE_STEEL_WING",
+      "MOVE_PURSUIT",
       "MOVE_AIR_CUTTER",
+      "MOVE_UPROAR",
       "MOVE_AIR_SLASH",
       "MOVE_BRAVE_BIRD",
-      "MOVE_UPROAR"
+      "MOVE_DEFOG"
     ],
     "TutorMoves": [
       "MOVE_AIR_CUTTER",
@@ -2449,10 +2454,15 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
+      "MOVE_FEINT_ATTACK",
+      "MOVE_FORESIGHT",
+      "MOVE_STEEL_WING",
+      "MOVE_PURSUIT",
       "MOVE_AIR_CUTTER",
+      "MOVE_UPROAR",
       "MOVE_AIR_SLASH",
       "MOVE_BRAVE_BIRD",
-      "MOVE_UPROAR"
+      "MOVE_DEFOG"
     ],
     "TutorMoves": [
       "MOVE_AIR_CUTTER",
@@ -2586,10 +2596,15 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
+      "MOVE_FEINT_ATTACK",
+      "MOVE_FORESIGHT",
+      "MOVE_STEEL_WING",
+      "MOVE_PURSUIT",
       "MOVE_AIR_CUTTER",
+      "MOVE_UPROAR",
       "MOVE_AIR_SLASH",
       "MOVE_BRAVE_BIRD",
-      "MOVE_UPROAR"
+      "MOVE_DEFOG"
     ],
     "TutorMoves": [
       "MOVE_AIR_CUTTER",
@@ -2738,14 +2753,16 @@
     "EggMoves": [
       "MOVE_BITE",
       "MOVE_COUNTER",
-      "MOVE_FINAL_GAMBIT",
-      "MOVE_FLAME_WHEEL",
+      "MOVE_SCREECH",
       "MOVE_FURY_SWIPES",
+      "MOVE_FLAME_WHEEL",
+      "MOVE_REVERSAL",
+      "MOVE_SWAGGER",
+      "MOVE_UPROAR",
+      "MOVE_ME_FIRST",
       "MOVE_LAST_RESORT",
       "MOVE_REVENGE",
-      "MOVE_REVERSAL",
-      "MOVE_SCREECH",
-      "MOVE_UPROAR"
+      "MOVE_FINAL_GAMBIT"
     ],
     "TutorMoves": [
       "MOVE_BODY_SLAM",
@@ -2916,14 +2933,16 @@
     "EggMoves": [
       "MOVE_BITE",
       "MOVE_COUNTER",
-      "MOVE_FINAL_GAMBIT",
-      "MOVE_FLAME_WHEEL",
+      "MOVE_SCREECH",
       "MOVE_FURY_SWIPES",
+      "MOVE_FLAME_WHEEL",
+      "MOVE_REVERSAL",
+      "MOVE_SWAGGER",
+      "MOVE_UPROAR",
+      "MOVE_ME_FIRST",
       "MOVE_LAST_RESORT",
       "MOVE_REVENGE",
-      "MOVE_REVERSAL",
-      "MOVE_SCREECH",
-      "MOVE_UPROAR"
+      "MOVE_FINAL_GAMBIT"
     ],
     "TutorMoves": [
       "MOVE_BODY_SLAM",
@@ -3061,14 +3080,18 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
-      "MOVE_ASTONISH",
-      "MOVE_FEATHER_DANCE",
       "MOVE_QUICK_ATTACK",
-      "MOVE_SCARY_FACE",
-      "MOVE_SKY_ATTACK",
       "MOVE_TRI_ATTACK",
+      "MOVE_SCARY_FACE",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_FALSE_SWIPE",
+      "MOVE_SKY_ATTACK",
+      "MOVE_ASTONISH",
+      "MOVE_WHIRLWIND",
       "MOVE_UPROAR",
-      "MOVE_WHIRLWIND"
+      "MOVE_FEATHER_DANCE",
+      "MOVE_RAZOR_WIND",
+      "MOVE_STEEL_WING"
     ],
     "TutorMoves": [
       "MOVE_AIR_CUTTER",
@@ -3215,14 +3238,18 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
-      "MOVE_ASTONISH",
-      "MOVE_FEATHER_DANCE",
       "MOVE_QUICK_ATTACK",
-      "MOVE_SCARY_FACE",
-      "MOVE_SKY_ATTACK",
       "MOVE_TRI_ATTACK",
+      "MOVE_SCARY_FACE",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_FALSE_SWIPE",
+      "MOVE_SKY_ATTACK",
+      "MOVE_ASTONISH",
+      "MOVE_WHIRLWIND",
       "MOVE_UPROAR",
-      "MOVE_WHIRLWIND"
+      "MOVE_FEATHER_DANCE",
+      "MOVE_RAZOR_WIND",
+      "MOVE_STEEL_WING"
     ],
     "TutorMoves": [
       "MOVE_AIR_CUTTER",
@@ -3814,13 +3841,22 @@
       "MOVE_ZAP_CANNON"
     ],
     "EggMoves": [
-      "MOVE_CHARGE",
-      "MOVE_DISARMING_VOICE",
-      "MOVE_FAKE_OUT",
-      "MOVE_FLAIL",
+      "MOVE_DOUBLE_SLAP",
+      "MOVE_BIDE",
+      "MOVE_REVERSAL",
       "MOVE_PRESENT",
+      "MOVE_ENCORE",
+      "MOVE_CHARGE",
+      "MOVE_WISH",
+      "MOVE_THUNDER_PUNCH",
+      "MOVE_FAKE_OUT",
       "MOVE_TICKLE",
-      "MOVE_WISH"
+      "MOVE_FLAIL",
+      "MOVE_ENDURE",
+      "MOVE_LUCKY_CHANT",
+      "MOVE_BESTOW",
+      "MOVE_DISARMING_VOICE",
+      "MOVE_ELECTRIC_TERRAIN"
     ],
     "TutorMoves": [
       "MOVE_BABY_DOLL_EYES",
@@ -4058,13 +4094,22 @@
       "MOVE_ZAP_CANNON"
     ],
     "EggMoves": [
-      "MOVE_CHARGE",
-      "MOVE_DISARMING_VOICE",
-      "MOVE_FAKE_OUT",
-      "MOVE_FLAIL",
+      "MOVE_DOUBLE_SLAP",
+      "MOVE_BIDE",
+      "MOVE_REVERSAL",
       "MOVE_PRESENT",
+      "MOVE_ENCORE",
+      "MOVE_CHARGE",
+      "MOVE_WISH",
+      "MOVE_THUNDER_PUNCH",
+      "MOVE_FAKE_OUT",
       "MOVE_TICKLE",
-      "MOVE_WISH"
+      "MOVE_FLAIL",
+      "MOVE_ENDURE",
+      "MOVE_LUCKY_CHANT",
+      "MOVE_BESTOW",
+      "MOVE_DISARMING_VOICE",
+      "MOVE_ELECTRIC_TERRAIN"
     ],
     "TutorMoves": [
       "MOVE_BABY_DOLL_EYES",
@@ -5712,11 +5757,11 @@
     "LevelMoves": [
       {
         "Level": 1,
-        "Move": "MOVE_POUND"
+        "Move": "MOVE_DISARMING_VOICE"
       },
       {
         "Level": 1,
-        "Move": "MOVE_GROWL"
+        "Move": "MOVE_SWEET_KISS"
       },
       {
         "Level": 1,
@@ -5724,7 +5769,7 @@
       },
       {
         "Level": 1,
-        "Move": "MOVE_ENCORE"
+        "Move": "MOVE_CHARM"
       },
       {
         "Level": 1,
@@ -5740,15 +5785,15 @@
       },
       {
         "Level": 1,
-        "Move": "MOVE_DISARMING_VOICE"
+        "Move": "MOVE_POUND"
       },
       {
         "Level": 1,
-        "Move": "MOVE_SWEET_KISS"
+        "Move": "MOVE_GROWL"
       },
       {
         "Level": 1,
-        "Move": "MOVE_CHARM"
+        "Move": "MOVE_ENCORE"
       },
       {
         "Level": 1,
@@ -5950,10 +5995,35 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_HEAL_PULSE",
+      "MOVE_MIMIC",
+      "MOVE_METRONOME",
+      "MOVE_AMNESIA",
+      "MOVE_SPLASH",
+      "MOVE_BELLY_DRUM",
       "MOVE_PRESENT",
+      "MOVE_SUBSTITUTE",
+      "MOVE_WISH",
+      "MOVE_FAKE_TEARS",
+      "MOVE_COVET",
+      "MOVE_AROMATHERAPY",
       "MOVE_TICKLE",
-      "MOVE_WISH"
+      "MOVE_STORED_POWER",
+      "MOVE_HEAL_PULSE",
+      "MOVE_MISTY_TERRAIN",
+      "MOVE_GROWL",
+      "MOVE_SING",
+      "MOVE_DEFENSE_CURL",
+      "MOVE_SWEET_KISS",
+      "MOVE_CHARM",
+      "MOVE_ENCORE",
+      "MOVE_MOONLIGHT",
+      "MOVE_FOLLOW_ME",
+      "MOVE_COSMIC_POWER",
+      "MOVE_GRAVITY",
+      "MOVE_HEALING_WISH",
+      "MOVE_COPYCAT",
+      "MOVE_AFTER_YOU",
+      "MOVE_DISARMING_VOICE"
     ],
     "TutorMoves": [
       "MOVE_AFTER_YOU",
@@ -6270,10 +6340,35 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_HEAL_PULSE",
+      "MOVE_MIMIC",
+      "MOVE_METRONOME",
+      "MOVE_AMNESIA",
+      "MOVE_SPLASH",
+      "MOVE_BELLY_DRUM",
       "MOVE_PRESENT",
+      "MOVE_SUBSTITUTE",
+      "MOVE_WISH",
+      "MOVE_FAKE_TEARS",
+      "MOVE_COVET",
+      "MOVE_AROMATHERAPY",
       "MOVE_TICKLE",
-      "MOVE_WISH"
+      "MOVE_STORED_POWER",
+      "MOVE_HEAL_PULSE",
+      "MOVE_MISTY_TERRAIN",
+      "MOVE_GROWL",
+      "MOVE_SING",
+      "MOVE_DEFENSE_CURL",
+      "MOVE_SWEET_KISS",
+      "MOVE_CHARM",
+      "MOVE_ENCORE",
+      "MOVE_MOONLIGHT",
+      "MOVE_FOLLOW_ME",
+      "MOVE_COSMIC_POWER",
+      "MOVE_GRAVITY",
+      "MOVE_HEALING_WISH",
+      "MOVE_COPYCAT",
+      "MOVE_AFTER_YOU",
+      "MOVE_DISARMING_VOICE"
     ],
     "TutorMoves": [
       "MOVE_AFTER_YOU",
@@ -6993,14 +7088,20 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_COVET",
-      "MOVE_GRAVITY",
-      "MOVE_HEAL_PULSE",
-      "MOVE_LAST_RESORT",
+      "MOVE_FEINT_ATTACK",
       "MOVE_PERISH_SONG",
       "MOVE_PRESENT",
-      "MOVE_ROLLOUT",
-      "MOVE_WISH"
+      "MOVE_WISH",
+      "MOVE_FAKE_TEARS",
+      "MOVE_COVET",
+      "MOVE_GRAVITY",
+      "MOVE_LAST_RESORT",
+      "MOVE_SLEEP_TALK",
+      "MOVE_PUNISHMENT",
+      "MOVE_CAPTIVATE",
+      "MOVE_HEAL_PULSE",
+      "MOVE_MISTY_TERRAIN",
+      "MOVE_ROLLOUT"
     ],
     "TutorMoves": [
       "MOVE_ALLY_SWITCH",
@@ -7288,14 +7389,20 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_COVET",
-      "MOVE_GRAVITY",
-      "MOVE_HEAL_PULSE",
-      "MOVE_LAST_RESORT",
+      "MOVE_FEINT_ATTACK",
       "MOVE_PERISH_SONG",
       "MOVE_PRESENT",
-      "MOVE_ROLLOUT",
-      "MOVE_WISH"
+      "MOVE_WISH",
+      "MOVE_FAKE_TEARS",
+      "MOVE_COVET",
+      "MOVE_GRAVITY",
+      "MOVE_LAST_RESORT",
+      "MOVE_SLEEP_TALK",
+      "MOVE_PUNISHMENT",
+      "MOVE_CAPTIVATE",
+      "MOVE_HEAL_PULSE",
+      "MOVE_MISTY_TERRAIN",
+      "MOVE_ROLLOUT"
     ],
     "TutorMoves": [
       "MOVE_ALLY_SWITCH",
@@ -7480,15 +7587,21 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_BRAVE_BIRD",
-      "MOVE_CURSE",
       "MOVE_GUST",
-      "MOVE_HYPNOSIS",
-      "MOVE_QUICK_ATTACK",
-      "MOVE_VENOM_DRENCH",
       "MOVE_WHIRLWIND",
-      "MOVE_WING_ATTACK",
-      "MOVE_ZEN_HEADBUTT"
+      "MOVE_QUICK_ATTACK",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_PURSUIT",
+      "MOVE_CURSE",
+      "MOVE_HYPNOSIS",
+      "MOVE_BRAVE_BIRD",
+      "MOVE_NASTY_PLOT",
+      "MOVE_ZEN_HEADBUTT",
+      "MOVE_GIGA_DRAIN",
+      "MOVE_STEEL_WING",
+      "MOVE_DEFOG",
+      "MOVE_VENOM_DRENCH",
+      "MOVE_WING_ATTACK"
     ],
     "TutorMoves": [
       "MOVE_AERIAL_ACE",
@@ -7653,15 +7766,21 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_BRAVE_BIRD",
-      "MOVE_CURSE",
       "MOVE_GUST",
-      "MOVE_HYPNOSIS",
-      "MOVE_QUICK_ATTACK",
-      "MOVE_VENOM_DRENCH",
       "MOVE_WHIRLWIND",
-      "MOVE_WING_ATTACK",
-      "MOVE_ZEN_HEADBUTT"
+      "MOVE_QUICK_ATTACK",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_PURSUIT",
+      "MOVE_CURSE",
+      "MOVE_HYPNOSIS",
+      "MOVE_BRAVE_BIRD",
+      "MOVE_NASTY_PLOT",
+      "MOVE_ZEN_HEADBUTT",
+      "MOVE_GIGA_DRAIN",
+      "MOVE_STEEL_WING",
+      "MOVE_DEFOG",
+      "MOVE_VENOM_DRENCH",
+      "MOVE_WING_ATTACK"
     ],
     "TutorMoves": [
       "MOVE_AERIAL_ACE",
@@ -13898,13 +14017,18 @@
       "MOVE_TOXIC"
     ],
     "EggMoves": [
+      "MOVE_MEGA_PUNCH",
+      "MOVE_ROCK_SLIDE",
       "MOVE_BLOCK",
-      "MOVE_CURSE",
-      "MOVE_DYNAMIC_PUNCH",
       "MOVE_FLAIL",
       "MOVE_HAMMER_ARM",
-      "MOVE_MEGA_PUNCH",
-      "MOVE_WIDE_GUARD"
+      "MOVE_CURSE",
+      "MOVE_ENDURE",
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_ROCK_CLIMB",
+      "MOVE_AUTOTOMIZE",
+      "MOVE_WIDE_GUARD",
+      "MOVE_DYNAMIC_PUNCH"
     ],
     "TutorMoves": [
       "MOVE_ANCIENT_POWER",
@@ -14091,13 +14215,18 @@
       "MOVE_TOXIC"
     ],
     "EggMoves": [
+      "MOVE_MEGA_PUNCH",
+      "MOVE_ROCK_SLIDE",
       "MOVE_BLOCK",
-      "MOVE_CURSE",
-      "MOVE_DYNAMIC_PUNCH",
       "MOVE_FLAIL",
       "MOVE_HAMMER_ARM",
-      "MOVE_MEGA_PUNCH",
-      "MOVE_WIDE_GUARD"
+      "MOVE_CURSE",
+      "MOVE_ENDURE",
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_ROCK_CLIMB",
+      "MOVE_AUTOTOMIZE",
+      "MOVE_WIDE_GUARD",
+      "MOVE_DYNAMIC_PUNCH"
     ],
     "TutorMoves": [
       "MOVE_ANCIENT_POWER",
@@ -14306,13 +14435,18 @@
       "MOVE_TOXIC"
     ],
     "EggMoves": [
+      "MOVE_MEGA_PUNCH",
+      "MOVE_ROCK_SLIDE",
       "MOVE_BLOCK",
-      "MOVE_CURSE",
-      "MOVE_DYNAMIC_PUNCH",
       "MOVE_FLAIL",
       "MOVE_HAMMER_ARM",
-      "MOVE_MEGA_PUNCH",
-      "MOVE_WIDE_GUARD"
+      "MOVE_CURSE",
+      "MOVE_ENDURE",
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_ROCK_CLIMB",
+      "MOVE_AUTOTOMIZE",
+      "MOVE_WIDE_GUARD",
+      "MOVE_DYNAMIC_PUNCH"
     ],
     "TutorMoves": [
       "MOVE_ANCIENT_POWER",
@@ -29437,10 +29571,20 @@
     "EggMoves": [
       "MOVE_VINE_WHIP",
       "MOVE_COUNTER",
+      "MOVE_LEECH_SEED",
       "MOVE_FLAIL",
       "MOVE_ANCIENT_POWER",
+      "MOVE_SWORDS_DANCE",
+      "MOVE_NATURE_POWER",
       "MOVE_INGRAIN",
-      "MOVE_HEAL_PULSE"
+      "MOVE_GRASS_WHISTLE",
+      "MOVE_AROMATHERAPY",
+      "MOVE_WRING_OUT",
+      "MOVE_LEAF_STORM",
+      "MOVE_BODY_SLAM",
+      "MOVE_REFRESH",
+      "MOVE_HEAL_PULSE",
+      "MOVE_GRASSY_TERRAIN"
     ],
     "TutorMoves": [
       "MOVE_ANCIENT_POWER",
@@ -29597,18 +29741,22 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
-      "MOVE_ANCIENT_POWER",
-      "MOVE_AROMATHERAPY",
-      "MOVE_BODY_SLAM",
+      "MOVE_VINE_WHIP",
       "MOVE_COUNTER",
-      "MOVE_FLAIL",
-      "MOVE_GRASSY_TERRAIN",
-      "MOVE_HEAL_PULSE",
-      "MOVE_INGRAIN",
-      "MOVE_LEAF_STORM",
       "MOVE_LEECH_SEED",
+      "MOVE_FLAIL",
+      "MOVE_ANCIENT_POWER",
+      "MOVE_SWORDS_DANCE",
       "MOVE_NATURE_POWER",
-      "MOVE_VINE_WHIP"
+      "MOVE_INGRAIN",
+      "MOVE_GRASS_WHISTLE",
+      "MOVE_AROMATHERAPY",
+      "MOVE_WRING_OUT",
+      "MOVE_LEAF_STORM",
+      "MOVE_BODY_SLAM",
+      "MOVE_REFRESH",
+      "MOVE_HEAL_PULSE",
+      "MOVE_GRASSY_TERRAIN"
     ],
     "TutorMoves": [
       "MOVE_ANCIENT_POWER",
@@ -29795,18 +29943,22 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_ANCIENT_POWER",
-      "MOVE_AROMATHERAPY",
-      "MOVE_BODY_SLAM",
+      "MOVE_VINE_WHIP",
       "MOVE_COUNTER",
-      "MOVE_FLAIL",
-      "MOVE_GRASSY_TERRAIN",
-      "MOVE_HEAL_PULSE",
-      "MOVE_INGRAIN",
-      "MOVE_LEAF_STORM",
       "MOVE_LEECH_SEED",
+      "MOVE_FLAIL",
+      "MOVE_ANCIENT_POWER",
+      "MOVE_SWORDS_DANCE",
       "MOVE_NATURE_POWER",
-      "MOVE_VINE_WHIP"
+      "MOVE_INGRAIN",
+      "MOVE_GRASS_WHISTLE",
+      "MOVE_AROMATHERAPY",
+      "MOVE_WRING_OUT",
+      "MOVE_LEAF_STORM",
+      "MOVE_BODY_SLAM",
+      "MOVE_REFRESH",
+      "MOVE_HEAL_PULSE",
+      "MOVE_GRASSY_TERRAIN"
     ],
     "TutorMoves": [
       "MOVE_ANCIENT_POWER",
@@ -29962,12 +30114,22 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_COVET",
-      "MOVE_CURSE",
-      "MOVE_DOUBLE_KICK",
-      "MOVE_EXTRASENSORY",
+      "MOVE_THRASH",
+      "MOVE_QUICK_ATTACK",
+      "MOVE_FURY_SWIPES",
+      "MOVE_REVERSAL",
+      "MOVE_FORESIGHT",
+      "MOVE_SUBMISSION",
+      "MOVE_CRUSH_CLAW",
       "MOVE_HOWL",
-      "MOVE_REVERSAL"
+      "MOVE_COVET",
+      "MOVE_DOUBLE_KICK",
+      "MOVE_DOUBLE_EDGE",
+      "MOVE_FLARE_BLITZ",
+      "MOVE_EXTRASENSORY",
+      "MOVE_NATURE_POWER",
+      "MOVE_FLAME_BURST",
+      "MOVE_CURSE"
     ],
     "TutorMoves": [
       "MOVE_AERIAL_ACE",
@@ -30125,12 +30287,22 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_COVET",
-      "MOVE_CURSE",
-      "MOVE_DOUBLE_KICK",
-      "MOVE_EXTRASENSORY",
+      "MOVE_THRASH",
+      "MOVE_QUICK_ATTACK",
+      "MOVE_FURY_SWIPES",
+      "MOVE_REVERSAL",
+      "MOVE_FORESIGHT",
+      "MOVE_SUBMISSION",
+      "MOVE_CRUSH_CLAW",
       "MOVE_HOWL",
-      "MOVE_REVERSAL"
+      "MOVE_COVET",
+      "MOVE_DOUBLE_KICK",
+      "MOVE_DOUBLE_EDGE",
+      "MOVE_FLARE_BLITZ",
+      "MOVE_EXTRASENSORY",
+      "MOVE_NATURE_POWER",
+      "MOVE_FLAME_BURST",
+      "MOVE_CURSE"
     ],
     "TutorMoves": [
       "MOVE_AERIAL_ACE",
@@ -30326,12 +30498,22 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_COVET",
-      "MOVE_CURSE",
-      "MOVE_DOUBLE_KICK",
-      "MOVE_EXTRASENSORY",
+      "MOVE_THRASH",
+      "MOVE_QUICK_ATTACK",
+      "MOVE_FURY_SWIPES",
+      "MOVE_REVERSAL",
+      "MOVE_FORESIGHT",
+      "MOVE_SUBMISSION",
+      "MOVE_CRUSH_CLAW",
       "MOVE_HOWL",
-      "MOVE_REVERSAL"
+      "MOVE_COVET",
+      "MOVE_DOUBLE_KICK",
+      "MOVE_DOUBLE_EDGE",
+      "MOVE_FLARE_BLITZ",
+      "MOVE_EXTRASENSORY",
+      "MOVE_NATURE_POWER",
+      "MOVE_FLAME_BURST",
+      "MOVE_CURSE"
     ],
     "TutorMoves": [
       "MOVE_BLAST_BURN",
@@ -30519,11 +30701,24 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
-      "MOVE_COUNTER",
+      "MOVE_RAZOR_WIND",
+      "MOVE_THRASH",
+      "MOVE_HYDRO_PUMP",
+      "MOVE_ROCK_SLIDE",
+      "MOVE_CRUNCH",
       "MOVE_ANCIENT_POWER",
-      "MOVE_FLATTER",
+      "MOVE_MUD_SPORT",
+      "MOVE_DRAGON_CLAW",
+      "MOVE_WATER_SPORT",
+      "MOVE_ICE_PUNCH",
+      "MOVE_METAL_CLAW",
+      "MOVE_DRAGON_DANCE",
+      "MOVE_AQUA_JET",
+      "MOVE_FAKE_TEARS",
       "MOVE_BLOCK",
-      "MOVE_AQUA_JET"
+      "MOVE_WATER_PULSE",
+      "MOVE_FLATTER",
+      "MOVE_COUNTER"
     ],
     "TutorMoves": [
       "MOVE_ANCIENT_POWER",
@@ -30716,17 +30911,24 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
-      "MOVE_ANCIENT_POWER",
-      "MOVE_AQUA_JET",
-      "MOVE_BLOCK",
-      "MOVE_CRUNCH",
-      "MOVE_DRAGON_DANCE",
-      "MOVE_FAKE_TEARS",
-      "MOVE_FLATTER",
+      "MOVE_RAZOR_WIND",
+      "MOVE_THRASH",
       "MOVE_HYDRO_PUMP",
+      "MOVE_ROCK_SLIDE",
+      "MOVE_CRUNCH",
+      "MOVE_ANCIENT_POWER",
+      "MOVE_MUD_SPORT",
+      "MOVE_DRAGON_CLAW",
+      "MOVE_WATER_SPORT",
       "MOVE_ICE_PUNCH",
       "MOVE_METAL_CLAW",
-      "MOVE_THRASH"
+      "MOVE_DRAGON_DANCE",
+      "MOVE_AQUA_JET",
+      "MOVE_FAKE_TEARS",
+      "MOVE_BLOCK",
+      "MOVE_WATER_PULSE",
+      "MOVE_FLATTER",
+      "MOVE_COUNTER"
     ],
     "TutorMoves": [
       "MOVE_ANCIENT_POWER",
@@ -30942,17 +31144,24 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
-      "MOVE_ANCIENT_POWER",
-      "MOVE_AQUA_JET",
-      "MOVE_BLOCK",
-      "MOVE_CRUNCH",
-      "MOVE_DRAGON_DANCE",
-      "MOVE_FAKE_TEARS",
-      "MOVE_FLATTER",
+      "MOVE_RAZOR_WIND",
+      "MOVE_THRASH",
       "MOVE_HYDRO_PUMP",
+      "MOVE_ROCK_SLIDE",
+      "MOVE_CRUNCH",
+      "MOVE_ANCIENT_POWER",
+      "MOVE_MUD_SPORT",
+      "MOVE_DRAGON_CLAW",
+      "MOVE_WATER_SPORT",
       "MOVE_ICE_PUNCH",
       "MOVE_METAL_CLAW",
-      "MOVE_THRASH"
+      "MOVE_DRAGON_DANCE",
+      "MOVE_AQUA_JET",
+      "MOVE_FAKE_TEARS",
+      "MOVE_BLOCK",
+      "MOVE_WATER_PULSE",
+      "MOVE_FLATTER",
+      "MOVE_COUNTER"
     ],
     "TutorMoves": [
       "MOVE_ANCIENT_POWER",
@@ -31144,11 +31353,21 @@
       "MOVE_WORK_UP"
     ],
     "EggMoves": [
-      "MOVE_BABY_DOLL_EYES",
+      "MOVE_DOUBLE_EDGE",
       "MOVE_FOCUS_ENERGY",
-      "MOVE_LAST_RESORT",
-      "MOVE_REVERSAL",
       "MOVE_SLASH",
+      "MOVE_REVERSAL",
+      "MOVE_PURSUIT",
+      "MOVE_SUBSTITUTE",
+      "MOVE_TRICK",
+      "MOVE_ASSIST",
+      "MOVE_CHARM",
+      "MOVE_COVET",
+      "MOVE_LAST_RESORT",
+      "MOVE_IRON_TAIL",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_CAPTIVATE",
+      "MOVE_BABY_DOLL_EYES",
       "MOVE_TIDY_UP"
     ],
     "TutorMoves": [
@@ -31359,11 +31578,21 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_BABY_DOLL_EYES",
+      "MOVE_DOUBLE_EDGE",
       "MOVE_FOCUS_ENERGY",
-      "MOVE_LAST_RESORT",
-      "MOVE_REVERSAL",
       "MOVE_SLASH",
+      "MOVE_REVERSAL",
+      "MOVE_PURSUIT",
+      "MOVE_SUBSTITUTE",
+      "MOVE_TRICK",
+      "MOVE_ASSIST",
+      "MOVE_CHARM",
+      "MOVE_COVET",
+      "MOVE_LAST_RESORT",
+      "MOVE_IRON_TAIL",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_CAPTIVATE",
+      "MOVE_BABY_DOLL_EYES",
       "MOVE_TIDY_UP"
     ],
     "TutorMoves": [
@@ -31549,11 +31778,18 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_FEATHER_DANCE",
-      "MOVE_NIGHT_SHADE",
-      "MOVE_SUPERSONIC",
+      "MOVE_WING_ATTACK",
       "MOVE_WHIRLWIND",
-      "MOVE_WING_ATTACK"
+      "MOVE_SUPERSONIC",
+      "MOVE_MIRROR_MOVE",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_SKY_ATTACK",
+      "MOVE_FEATHER_DANCE",
+      "MOVE_AGILITY",
+      "MOVE_NIGHT_SHADE",
+      "MOVE_DEFOG",
+      "MOVE_MEAN_LOOK",
+      "MOVE_HURRICANE"
     ],
     "TutorMoves": [
       "MOVE_AIR_CUTTER",
@@ -31741,11 +31977,18 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_FEATHER_DANCE",
-      "MOVE_NIGHT_SHADE",
-      "MOVE_SUPERSONIC",
+      "MOVE_WING_ATTACK",
       "MOVE_WHIRLWIND",
-      "MOVE_WING_ATTACK"
+      "MOVE_SUPERSONIC",
+      "MOVE_MIRROR_MOVE",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_SKY_ATTACK",
+      "MOVE_FEATHER_DANCE",
+      "MOVE_AGILITY",
+      "MOVE_NIGHT_SHADE",
+      "MOVE_DEFOG",
+      "MOVE_MEAN_LOOK",
+      "MOVE_HURRICANE"
     ],
     "TutorMoves": [
       "MOVE_AIR_CUTTER",
@@ -31895,13 +32138,21 @@
       "MOVE_U_TURN"
     ],
     "EggMoves": [
-      "MOVE_BUG_BITE",
-      "MOVE_COUNTER",
+      "MOVE_PSYBEAM",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_BIDE",
+      "MOVE_SILVER_WIND",
+      "MOVE_SCREECH",
       "MOVE_ENCORE",
       "MOVE_KNOCK_OFF",
-      "MOVE_PSYBEAM",
-      "MOVE_SCREECH",
-      "MOVE_TAILWIND"
+      "MOVE_BUG_BUZZ",
+      "MOVE_BUG_BITE",
+      "MOVE_DIZZY_PUNCH",
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_DRAIN_PUNCH",
+      "MOVE_TAILWIND",
+      "MOVE_COUNTER",
+      "MOVE_ENDURE"
     ],
     "TutorMoves": [
       "MOVE_AIR_CUTTER",
@@ -32057,13 +32308,21 @@
       "MOVE_U_TURN"
     ],
     "EggMoves": [
-      "MOVE_BUG_BITE",
-      "MOVE_COUNTER",
+      "MOVE_PSYBEAM",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_BIDE",
+      "MOVE_SILVER_WIND",
+      "MOVE_SCREECH",
       "MOVE_ENCORE",
       "MOVE_KNOCK_OFF",
-      "MOVE_PSYBEAM",
-      "MOVE_SCREECH",
-      "MOVE_TAILWIND"
+      "MOVE_BUG_BUZZ",
+      "MOVE_BUG_BITE",
+      "MOVE_DIZZY_PUNCH",
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_DRAIN_PUNCH",
+      "MOVE_TAILWIND",
+      "MOVE_COUNTER",
+      "MOVE_ENDURE"
     ],
     "TutorMoves": [
       "MOVE_AIR_CUTTER",
@@ -32231,11 +32490,20 @@
       "MOVE_X_SCISSOR"
     ],
     "EggMoves": [
+      "MOVE_SONIC_BOOM",
       "MOVE_DISABLE",
-      "MOVE_LUNGE",
-      "MOVE_MEGAHORN",
+      "MOVE_PSYBEAM",
+      "MOVE_BATON_PASS",
+      "MOVE_PURSUIT",
+      "MOVE_SIGNAL_BEAM",
+      "MOVE_TOXIC_SPIKES",
+      "MOVE_POISON_JAB",
+      "MOVE_TWINEEDLE",
       "MOVE_NIGHT_SLASH",
-      "MOVE_RAGE_POWDER"
+      "MOVE_RAGE_POWDER",
+      "MOVE_ELECTROWEB",
+      "MOVE_MEGAHORN",
+      "MOVE_LUNGE"
     ],
     "TutorMoves": [
       "MOVE_BODY_SLAM",
@@ -32421,11 +32689,20 @@
       "MOVE_X_SCISSOR"
     ],
     "EggMoves": [
+      "MOVE_SONIC_BOOM",
       "MOVE_DISABLE",
-      "MOVE_LUNGE",
-      "MOVE_MEGAHORN",
+      "MOVE_PSYBEAM",
+      "MOVE_BATON_PASS",
+      "MOVE_PURSUIT",
+      "MOVE_SIGNAL_BEAM",
+      "MOVE_TOXIC_SPIKES",
+      "MOVE_POISON_JAB",
+      "MOVE_TWINEEDLE",
       "MOVE_NIGHT_SLASH",
-      "MOVE_RAGE_POWDER"
+      "MOVE_RAGE_POWDER",
+      "MOVE_ELECTROWEB",
+      "MOVE_MEGAHORN",
+      "MOVE_LUNGE"
     ],
     "TutorMoves": [
       "MOVE_BODY_SLAM",
@@ -32586,15 +32863,21 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_BRAVE_BIRD",
-      "MOVE_CURSE",
       "MOVE_GUST",
-      "MOVE_HYPNOSIS",
-      "MOVE_QUICK_ATTACK",
-      "MOVE_VENOM_DRENCH",
       "MOVE_WHIRLWIND",
-      "MOVE_WING_ATTACK",
-      "MOVE_ZEN_HEADBUTT"
+      "MOVE_QUICK_ATTACK",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_PURSUIT",
+      "MOVE_CURSE",
+      "MOVE_HYPNOSIS",
+      "MOVE_BRAVE_BIRD",
+      "MOVE_NASTY_PLOT",
+      "MOVE_ZEN_HEADBUTT",
+      "MOVE_GIGA_DRAIN",
+      "MOVE_STEEL_WING",
+      "MOVE_DEFOG",
+      "MOVE_VENOM_DRENCH",
+      "MOVE_WING_ATTACK"
     ],
     "TutorMoves": [
       "MOVE_AERIAL_ACE",
@@ -33077,13 +33360,22 @@
       "MOVE_ZAP_CANNON"
     ],
     "EggMoves": [
-      "MOVE_CHARGE",
-      "MOVE_DISARMING_VOICE",
-      "MOVE_FAKE_OUT",
-      "MOVE_FLAIL",
+      "MOVE_DOUBLE_SLAP",
+      "MOVE_BIDE",
+      "MOVE_REVERSAL",
       "MOVE_PRESENT",
+      "MOVE_ENCORE",
+      "MOVE_CHARGE",
+      "MOVE_WISH",
+      "MOVE_THUNDER_PUNCH",
+      "MOVE_FAKE_OUT",
       "MOVE_TICKLE",
-      "MOVE_WISH"
+      "MOVE_FLAIL",
+      "MOVE_ENDURE",
+      "MOVE_LUCKY_CHANT",
+      "MOVE_BESTOW",
+      "MOVE_DISARMING_VOICE",
+      "MOVE_ELECTRIC_TERRAIN"
     ],
     "TutorMoves": [
       "MOVE_BABY_DOLL_EYES",
@@ -33243,10 +33535,35 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_HEAL_PULSE",
+      "MOVE_MIMIC",
+      "MOVE_METRONOME",
+      "MOVE_AMNESIA",
+      "MOVE_SPLASH",
+      "MOVE_BELLY_DRUM",
       "MOVE_PRESENT",
+      "MOVE_SUBSTITUTE",
+      "MOVE_WISH",
+      "MOVE_FAKE_TEARS",
+      "MOVE_COVET",
+      "MOVE_AROMATHERAPY",
       "MOVE_TICKLE",
-      "MOVE_WISH"
+      "MOVE_STORED_POWER",
+      "MOVE_HEAL_PULSE",
+      "MOVE_MISTY_TERRAIN",
+      "MOVE_GROWL",
+      "MOVE_SING",
+      "MOVE_DEFENSE_CURL",
+      "MOVE_SWEET_KISS",
+      "MOVE_CHARM",
+      "MOVE_ENCORE",
+      "MOVE_MOONLIGHT",
+      "MOVE_FOLLOW_ME",
+      "MOVE_COSMIC_POWER",
+      "MOVE_GRAVITY",
+      "MOVE_HEALING_WISH",
+      "MOVE_COPYCAT",
+      "MOVE_AFTER_YOU",
+      "MOVE_DISARMING_VOICE"
     ],
     "TutorMoves": [
       "MOVE_AFTER_YOU",
@@ -33408,14 +33725,20 @@
       "MOVE_ZAP_CANNON"
     ],
     "EggMoves": [
-      "MOVE_COVET",
-      "MOVE_GRAVITY",
-      "MOVE_HEAL_PULSE",
-      "MOVE_LAST_RESORT",
+      "MOVE_FEINT_ATTACK",
       "MOVE_PERISH_SONG",
       "MOVE_PRESENT",
-      "MOVE_ROLLOUT",
-      "MOVE_WISH"
+      "MOVE_WISH",
+      "MOVE_FAKE_TEARS",
+      "MOVE_COVET",
+      "MOVE_GRAVITY",
+      "MOVE_LAST_RESORT",
+      "MOVE_SLEEP_TALK",
+      "MOVE_PUNISHMENT",
+      "MOVE_CAPTIVATE",
+      "MOVE_HEAL_PULSE",
+      "MOVE_MISTY_TERRAIN",
+      "MOVE_ROLLOUT"
     ],
     "TutorMoves": [
       "MOVE_BODY_SLAM",
@@ -33605,13 +33928,21 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_EXTRASENSORY",
-      "MOVE_FUTURE_SIGHT",
-      "MOVE_MORNING_SUN",
       "MOVE_PECK",
+      "MOVE_MIRROR_MOVE",
+      "MOVE_SUBSTITUTE",
+      "MOVE_FORESIGHT",
       "MOVE_PRESENT",
+      "MOVE_PSYCH_UP",
+      "MOVE_FUTURE_SIGHT",
       "MOVE_PSYCHO_SHIFT",
-      "MOVE_STORED_POWER"
+      "MOVE_LUCKY_CHANT",
+      "MOVE_NASTY_PLOT",
+      "MOVE_EXTRASENSORY",
+      "MOVE_MORNING_SUN",
+      "MOVE_SECRET_POWER",
+      "MOVE_STORED_POWER",
+      "MOVE_AERIAL_ACE"
     ],
     "TutorMoves": [
       "MOVE_AFTER_YOU",
@@ -33837,13 +34168,21 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_EXTRASENSORY",
-      "MOVE_FUTURE_SIGHT",
-      "MOVE_MORNING_SUN",
       "MOVE_PECK",
+      "MOVE_MIRROR_MOVE",
+      "MOVE_SUBSTITUTE",
+      "MOVE_FORESIGHT",
       "MOVE_PRESENT",
+      "MOVE_PSYCH_UP",
+      "MOVE_FUTURE_SIGHT",
       "MOVE_PSYCHO_SHIFT",
-      "MOVE_STORED_POWER"
+      "MOVE_LUCKY_CHANT",
+      "MOVE_NASTY_PLOT",
+      "MOVE_EXTRASENSORY",
+      "MOVE_MORNING_SUN",
+      "MOVE_SECRET_POWER",
+      "MOVE_STORED_POWER",
+      "MOVE_AERIAL_ACE"
     ],
     "TutorMoves": [
       "MOVE_AERIAL_ACE",
@@ -84993,13 +85332,21 @@
       "MOVE_ZEN_HEADBUTT"
     ],
     "EggMoves": [
-      "MOVE_EXTRASENSORY",
-      "MOVE_FUTURE_SIGHT",
-      "MOVE_MORNING_SUN",
       "MOVE_PECK",
+      "MOVE_MIRROR_MOVE",
+      "MOVE_SUBSTITUTE",
+      "MOVE_FORESIGHT",
       "MOVE_PRESENT",
+      "MOVE_PSYCH_UP",
+      "MOVE_FUTURE_SIGHT",
       "MOVE_PSYCHO_SHIFT",
-      "MOVE_STORED_POWER"
+      "MOVE_LUCKY_CHANT",
+      "MOVE_NASTY_PLOT",
+      "MOVE_EXTRASENSORY",
+      "MOVE_MORNING_SUN",
+      "MOVE_SECRET_POWER",
+      "MOVE_STORED_POWER",
+      "MOVE_AERIAL_ACE"
     ],
     "TutorMoves": [
       "MOVE_AERIAL_ACE",
